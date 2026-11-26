@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="20" role="img" aria-label="JavaScript: Vanilla">
+  <title>JavaScript: Vanilla</title>
+  <clipPath id="r"><rect width="115" height="20" rx="3"/></clipPath>
+  <g clip-path="url(#r)"><rect width="68" height="20" fill="#464d55"/><rect x="68" width="47" height="20" fill="#f0d242"/></g>
+  <g font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle"><text x="34" y="14" fill="white">JavaScript</text><text x="91.5" y="14" fill="#202329">Vanilla</text></g>
+</svg>
